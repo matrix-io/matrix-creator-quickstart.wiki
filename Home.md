@@ -4,4 +4,4 @@ Welcome to the MATRIX Creator wiki!
 * [FPGA programming : Let's play with the leds](fpga-programming)
 * [SAM3 MCU firmware programming](sam3mcu-programming)
 
-Questions? Post them on [http://raspberrypi.stackexchange.com](raspberrypi.stackexchange.com)! Use the tag #matrix-creator
+Questions? Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
