@@ -9,4 +9,6 @@ Then you can install the required packages.
 
     sudo apt-get install xc3sprog matrix-creator-openocd
 
+Now you can [program the FPGA](fpga-programming) and start playing with the LEDs.
+
 Questions? Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
