@@ -69,4 +69,6 @@ Example output:
     Warn : Only resetting the Cortex-M core, use a reset-init event handler to reset any peripherals or configure     hardware srst support.
     shutdown command invoked
 
-Flashing succeeded if you get the line "wrote 38620 bytes from file blob/ch.bin to flash bank 0 at offset 0x00000000 in 1.256279s (30.021 KiB/s)" in the previous output. A small LED next to the SAM3 MCU should start flashing about once per second.
+Flashing succeeded if you get the line "wrote 38620 bytes from file blob/ch.bin to flash bank 0 at offset 0x00000000 in 1.256279s (30.021 KiB/s)" in the previous output. A small LED next to the SAM3 MCU should start flashing once per second.
+
+[Sample video](https://www.youtube.com/watch?v=K4TU3eBAOns)
