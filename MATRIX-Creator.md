@@ -1,3 +1,3 @@
 Welcome to the MATRIX Creator wiki!
 
-* [Getting Started](getting-started)
+* [Getting Started : Installing required software](getting-started)
