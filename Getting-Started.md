@@ -8,3 +8,5 @@ Then you need to install the software that will allow you to program the MATRIX 
 Then you can install the required packages.
 
     sudo apt-get install xc3sprog matrix-creator-openocd
+
+Questions? Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
