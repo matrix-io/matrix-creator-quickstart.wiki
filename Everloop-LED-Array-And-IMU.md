@@ -19,7 +19,7 @@ Spinning leds ( [video](https://www.youtube.com/watch?v=0cEtEyCdVI4) ):
 
     demos/everloop_demo
 
-Arc demo:
+Arc demo ( [video](https://www.youtube.com/watch?v=1UFFT1JSw4Q) ) :
 
     demos/arc_demo
 
