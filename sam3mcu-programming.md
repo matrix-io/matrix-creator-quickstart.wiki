@@ -74,3 +74,5 @@ Example output:
 Flashing succeeded if you get the line "wrote 38620 bytes from file blob/ch.bin to flash bank 0 at offset 0x00000000 in 1.256279s (30.021 KiB/s)" in the previous output. A small LED next to the SAM3 MCU should start flashing once per second.
 
 [Sample video](https://www.youtube.com/watch?v=K4TU3eBAOns)
+
+Questions? Post them on raspberrypi.stackexchange.com! Use the tag #matrix-creator
