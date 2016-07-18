@@ -1,5 +1,4 @@
-Welcome to the MATRIX Creator wiki!
-
+Welcome to the MATRIX Creator wiki! This is where we'll be hosting all the documentation. We're constantly updating this on a daily basis, so please stay tuned!
 
 * [Getting Started: Installing required software](getting-started)
 * [FPGA programming](fpga-programming)
