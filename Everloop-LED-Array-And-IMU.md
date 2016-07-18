@@ -1,6 +1,8 @@
 With the following instructions you will be able to run demos for the Everloop LED Array and for the IMU. These demos make use of the [hardware abstraction layer](https://github.com/matrix-io/matrix-creator-hal/tree/master/cpp/driver).
 
-As a prerequisite, you need to be able to build C++ programs in the Raspberry Pi. Please install the following programs:
+As a prerequisite, the [FPGA](fpga-programming) and the (SAM3 MCU)[sam3mcu-programming] need to be programmed. If you already programmed them, you can skip this step.
+
+You also need to be able to build C++ programs in the Raspberry Pi. Please install the following programs:
 
     apt-get install cmake
     apt-get install g++
