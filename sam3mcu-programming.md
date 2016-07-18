@@ -20,7 +20,7 @@ Then execute the following commands as root.
 Now you can program the firmware.
 
     cd firmware-0.8 
-    sudo openocd -f firmware-0.8/cfg/sam3s.cfg
+    sudo openocd -f cfg/sam3s.cfg
 
 Example output:
 
@@ -72,6 +72,8 @@ Example output:
     shutdown command invoked
 
 Flashing succeeded if you get the line "wrote 38620 bytes from file blob/ch.bin to flash bank 0 at offset 0x00000000 in 1.256279s (30.021 KiB/s)" in the previous output. A small LED next to the SAM3 MCU should start flashing once per second.
+
+If flashing fails, please retry the flashing command.
 
 [Sample video](https://www.youtube.com/watch?v=K4TU3eBAOns)
 
