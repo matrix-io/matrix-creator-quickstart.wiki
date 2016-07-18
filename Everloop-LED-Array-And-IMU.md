@@ -15,7 +15,7 @@ Now get the required source code and build it:
 
 If the project built with no issues you can run the demos. The demos run for ever, you can terminate them with Control+C.
 
-Spinning leds:
+Spinning leds ( [video](https://www.youtube.com/watch?v=0cEtEyCdVI4) ):
 
     demos/everloop_demo
 
