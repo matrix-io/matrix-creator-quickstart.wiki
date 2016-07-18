@@ -2,7 +2,7 @@ With the following instructions you will be able to run demos for the Everloop L
 
 [[https://creator.matrix.one/images/arm-matrix-2.png|alt=MATRIX Creator]]
 
-As a prerequisite, the [FPGA](fpga-programming) and the (SAM3 MCU)[sam3mcu-programming] need to be programmed. If you already programmed them, you can skip this step.
+As a prerequisite, the [FPGA](fpga-programming) and the [SAM3 MCU](sam3mcu-programming) need to be programmed. If you already programmed them, you can skip this step.
 
 You also need to be able to build C++ programs in the Raspberry Pi. Please install the following programs:
 
