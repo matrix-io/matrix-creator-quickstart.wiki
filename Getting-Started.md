@@ -7,7 +7,7 @@ Then you need to install the software that will allow you to program the MATRIX 
 
 Then you can install the required packages.
 
-    sudo apt-get install xc3sprog matrix-creator-openocd
+    sudo apt-get install xc3sprog matrix-creator-openocd wiringpi
 
 Now you can [program the FPGA](fpga-programming) and [start playing with the LEDs](everloop-led-array-and-imu).
 
