@@ -13,5 +13,27 @@ Now get the required source code and build it:
     mkdir build && cd build
     cmake .. && make
 
+If the project built with no issues you can run the demos. The demos run for ever, you can terminate them with Control+C.
+
+Spinning leds:
+
+    demos/everloop_demo
+
+Arc demo:
+
+    demos/arc_demo
+
+IMU demo:
+
+    demos/imu_demo
+
+The IMU demo will print yaw, roll and pitch values to the terminal. For instance:
+
+    yaw = 297.655
+    roll = 7.36769
+    pitch = 2.79913
+    yaw = 297.593
+    roll = 7.27593
+    pitch = 2.84725
 
 Questions? Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
