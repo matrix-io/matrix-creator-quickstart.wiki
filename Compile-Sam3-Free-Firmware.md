@@ -1,6 +1,6 @@
-You can build this in your host machine, and then copy the resulting binary to the raspberry pi.
+This firmware is used to read the sensors. You can build it in your host machine, and then copy the resulting binary to the Raspberry Pi.
 
-You can install this in the Rasbperry Pi (if you have enough space available) or in your host machine.
+First, you need to compile the firmware. You can do it in the Rasbperry Pi (if you have enough space available) or in your host machine if you want to do it faster.
 
     apt-get install gcc-arm-none-eabi
     git clone https://github.com/matrix-io/matrix-creator-mcu
