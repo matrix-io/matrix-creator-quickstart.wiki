@@ -1,13 +1,19 @@
 Welcome to the MATRIX Creator wiki! This is where we'll be hosting all the documentation. We're constantly updating this on a daily basis, so please stay tuned!
 
+## First steps
+
 * [Getting Started: Installing required software](getting-started)
 * [Everloop LED array and IMU](everloop-led-array-and-imu)
 
-FPGA and MCU:
+## More advanced steps
 
-These have been programmed for you in the [getting started](getting-started) session, but here is the documentation that you need in case you want to program them yourself. They will be programmed at boot by the package matrix-creator-initialization.
+FPGA and SAM3 MCU:
+
+These will be programmed for you at boot after you follow the [getting started](getting-started) session, but here is the documentation that you need in case you want to program them yourself.
 
 * [FPGA programming](fpga-programming)
 * [SAM3 MCU firmware programming](sam3mcu-programming)
 
-Questions? Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
+## Questions?
+
+Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
