@@ -9,10 +9,9 @@ Then you can install the required packages.
 
     sudo apt-get install xc3sprog matrix-creator-openocd wiringpi matrix-creator-initialization
 
-Now reboot your machine and the FPGA and the SAM3 MCU will be programmed for you.
-
-Remember that after *every* reboot the FPGA will be programmed for you with the default firmware and you will be able to [play with the EverLoop LEDs](everloop-led-array-and-imu).
+Now reboot the Raspberry Pi. After rebooting the FPGA and the SAM3 MCU will be programmed for you automatically.
+That is, after *every* reboot the FPGA will be programmed for you with the default firmware and you will be able to [play with the EverLoop LEDs](everloop-led-array-and-imu).
  
-But if you wish, you can also learn more about [how to program the FPGA](fpga-programming).
+If you wish, you can also learn more about [how to program the FPGA](fpga-programming).
 
 Questions? Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
