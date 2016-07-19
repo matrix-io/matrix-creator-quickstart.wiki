@@ -6,7 +6,7 @@ As a prerequisite, the [FPGA](fpga-programming) and the [SAM3 MCU](sam3mcu-progr
 
 You also need to be able to build C++ programs in the Raspberry Pi. Please install the following programs:
 
-    apt-get install cmake g++ git
+    sudo apt-get install cmake g++ git
 
 Now get the required source code and build it:
 
