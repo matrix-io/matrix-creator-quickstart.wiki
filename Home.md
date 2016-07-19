@@ -5,7 +5,7 @@ Welcome to the MATRIX Creator wiki! This is where we'll be hosting all the docum
 * [Getting Started: Installing required software](getting-started)
 * [Everloop LED array and IMU](everloop-led-array-and-imu)
 
-## More advanced steps
+## Next steps
 
 ### FPGA and SAM3 MCU
 
