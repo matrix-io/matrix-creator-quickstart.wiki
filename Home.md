@@ -7,7 +7,7 @@ Welcome to the MATRIX Creator wiki! This is where we'll be hosting all the docum
 
 ## More advanced steps
 
-FPGA and SAM3 MCU:
+### FPGA and SAM3 MCU
 
 These will be programmed for you at boot after you follow the [getting started](getting-started) session, but here is the documentation that you need in case you want to program them yourself.
 
