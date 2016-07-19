@@ -11,8 +11,8 @@ Then you can install the required packages.
 
 Now reboot your machine and the FPGA and the SAM3 MCU will be programmed for you.
 
-Remember that after reboot the FPGA has been programmed for you with the default firmware and you can already [start playing with the LEDs](everloop-led-array-and-imu).
+Remember that after reboot the FPGA will be programmed for you with the default firmware and you will be able to [play with the EverLoop LEDs](everloop-led-array-and-imu).
  
-But you can also learn more about [how to program the FPGA](fpga-programming).
+But if you wish, you can also learn more about [how to program the FPGA](fpga-programming).
 
 Questions? Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
