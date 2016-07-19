@@ -11,7 +11,7 @@ Then you can install the required packages.
 
 Now reboot your machine and the FPGA and the SAM3 MCU will be programmed for you.
 
-Remember that after reboot the FPGA will be programmed for you with the default firmware and you will be able to [play with the EverLoop LEDs](everloop-led-array-and-imu).
+Remember that after *every* reboot the FPGA will be programmed for you with the default firmware and you will be able to [play with the EverLoop LEDs](everloop-led-array-and-imu).
  
 But if you wish, you can also learn more about [how to program the FPGA](fpga-programming).
 
