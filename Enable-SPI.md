@@ -8,8 +8,20 @@ First, open raspi-config.
 
 [[https://storage.googleapis.com/packages.matrix.one/wiki-images/enable-spi/1-open.png|alt=open the interface]]
 
-Then navigate the interface to activate the SPI bus.
+Then navigate the interface to activate the SPI bus. Go to advanced options.
 
 [[https://storage.googleapis.com/packages.matrix.one/wiki-images/enable-spi/2-select-advanced.png|alt=select advanced]]
 
+Select SPI.
+
 [[https://storage.googleapis.com/packages.matrix.one/wiki-images/enable-spi/3-select-spi.png|alt=select SPI]]
+
+Enable SPI.
+
+[[https://storage.googleapis.com/packages.matrix.one/wiki-images/enable-spi/4-enable.jpg|alt=enable SPI]]
+
+Verify that SPI has been enabled.
+
+[[https://storage.googleapis.com/packages.matrix.one/wiki-images/enable-spi/5-enabled.jpg|alt=SPI enabled]]
+
+Now you can exit raspi-config and SPI will be permanently enabled.
