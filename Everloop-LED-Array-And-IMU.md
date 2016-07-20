@@ -2,7 +2,7 @@ With the following instructions you will be able to run demos for the Everloop L
 
 [[https://creator.matrix.one/images/arm-matrix-2.png|alt=MATRIX Creator]]
 
-As a prerequisite, the [FPGA](fpga-programming) and the [SAM3 MCU](sam3mcu-programming) need to be programmed. If you already programmed them, you can skip this step. If you followed the [getting started](getting-started) steps they should have been programmed for you.
+If you followed the [getting started](getting-started) steps the [FPGA](fpga-programming) and the [SAM3 MCU](sam3mcu-programming) should be programmed and ready.
 
 You also need to [enable SPI in Raspbian](enable-spi). This is important, it comes disabled by default and without enabling it this demo won't work.
 
