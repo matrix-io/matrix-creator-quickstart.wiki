@@ -4,6 +4,7 @@ Then you need to install the software that will allow you to program the MATRIX 
 
     echo "deb http://packages.matrix.one/matrix-creator/ ./" | sudo tee --append /etc/apt/sources.list
 
+Now update the package list.
 
     sudo apt-get update
 
