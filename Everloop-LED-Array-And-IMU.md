@@ -6,10 +6,6 @@ If you followed the [getting started](getting-started) steps the [FPGA](fpga-pro
 
 You also need to [enable SPI in Raspbian](enable-spi). This is important, it comes disabled by default and without enabling it this demo won't work.
 
-You also need to be able to build C++ programs in the Raspberry Pi. Please install the following programs:
-
-    sudo apt-get install cmake g++ git
-
 Now get the required source code and build it:
 
     git clone https://github.com/matrix-io/matrix-creator-hal.git
