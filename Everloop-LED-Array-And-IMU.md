@@ -37,6 +37,8 @@ Compass demo:
     yaw = -115.468	roll = 3.34762	pitch = 0.42658
     yaw = -116.423	roll = 3.49536	pitch = 0.566351
 
+Microphones:
+
     demos/mic_demo
 
     52	29	54	74	74	49	39	60
