@@ -37,4 +37,13 @@ Compass demo:
     yaw = -115.468	roll = 3.34762	pitch = 0.42658
     yaw = -116.423	roll = 3.49536	pitch = 0.566351
 
+    demos/mic_demo
+
+    52	29	54	74	74	49	39	60
+    60	31	52	46	41	55	68	70
+    60	44	55	43	53	68	62	62
+    45	17	69	54	18	38	74	67
+
+    (You get one value for each microphone)
+
 Questions? Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
