@@ -27,17 +27,14 @@ Arc demo ( [video](https://www.youtube.com/watch?v=1UFFT1JSw4Q) ) :
 
     demos/arc_demo
 
-IMU demo:
+Compass demo:
 
-    demos/imu_demo
+    demos/compass_demo
 
-The IMU demo will print yaw, roll and pitch values to the terminal. For instance:
-
-    yaw = 297.655
-    roll = 7.36769
-    pitch = 2.79913
-    yaw = 297.593
-    roll = 7.27593
-    pitch = 2.84725
+    yaw = -116.006	roll = 3.19588	pitch = 0.370596
+    yaw = -116.577	roll = 3.61794	pitch = 0.210613
+    yaw = -115.649	roll = 3.64227	pitch = 0.334733
+    yaw = -115.468	roll = 3.34762	pitch = 0.42658
+    yaw = -116.423	roll = 3.49536	pitch = 0.566351
 
 Questions? Post them on [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com)! Use the tag #matrix-creator
