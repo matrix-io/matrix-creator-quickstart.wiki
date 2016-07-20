@@ -1,5 +1,7 @@
 Welcome to the MATRIX Creator wiki! This is where we'll be hosting all the documentation. We're constantly updating this on a daily basis, so please stay tuned!
 
+[[http://packages.matrix.one/wiki-images/general-assets/hand-small.png|alt=MATRIX Creator]]
+
 ## First steps
 
 * [Getting Started: Installing required software](getting-started)
