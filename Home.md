@@ -19,7 +19,7 @@ These will be programmed for you at boot after you follow the [getting started](
 
 ## HARDWARE
 * [Overview](Hardware)
-* [Expansion connector pinout](Hardware-CREATOR-Pinout)
+* [Expansion connector pinout](matrix-creator-pinout)
 * [Firmware for the SAM3S MCU](https://github.com/matrix-io/matrix-creator-mcu)
 * [Verilog example](https://github.com/matrix-io/matrix-creator-fpga)
 
