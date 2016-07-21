@@ -1,9 +1,10 @@
-## Expansion location
-![](https://storage.googleapis.com/packages.matrix.one/wiki-images/hardware/creator_expansion.jpg)
-
 ## Expansion pinout
 ![Pinout](https://storage.googleapis.com/packages.matrix.one/wiki-images/hardware/creator_pinout.png)
 
+## Expansion location
+![](https://storage.googleapis.com/packages.matrix.one/wiki-images/hardware/creator_expansion.jpg)
+
+## FPGA's UCF definition
 ```
 NET "DF<16>" LOC="P106";
 NET "DF<15>" LOC="P102";
