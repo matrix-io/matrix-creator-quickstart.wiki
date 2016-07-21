@@ -1,9 +1,8 @@
 Technical Datasheet:
 
-SAM3S : http://www.atmel.com/Images/Atmel-6500-32-bit-Cortex-M3-Microcontroller-SAM3S4-SAM3S2-SAM3S1_Datasheet.pdf
+* [Atmel 32 bits Cortex M3 SAM3S2](http://www.atmel.com/Images/Atmel-6500-32-bit-Cortex-M3-Microcontroller-SAM3S4-SAM3S2-SAM3S1_Datasheet.pdf)
 
-FPGA:
-http://www.xilinx.com/support/documentation/data_sheets/ds160.pdf
+* [Xilinx Spartan 6S XC6SLX4 FPGA](http://www.xilinx.com/support/documentation/data_sheets/ds160.pdf)
 
 MICS:
 http://www.st.com/content/ccc/resource/technical/document/datasheet/57/af/88/31/7b/59/4f/77/DM00111225.pdf/files/DM00111225.pdf/jcr:content/translations/en.DM00111225.pdf
