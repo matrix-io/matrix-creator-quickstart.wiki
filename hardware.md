@@ -8,12 +8,14 @@ MICS:
 [MEMS MP34DB02](http://www.st.com/content/ccc/resource/technical/document/datasheet/57/af/88/31/7b/59/4f/77/DM00111225.pdf/files/DM00111225.pdf/jcr:content/translations/en.DM00111225.pdf)
 
 iNEMO (IMU):
-[ST LSM9DS1](http://www.st.com/content/ccc/resource/technical/document/datasheet/1e/3f/2a/d6/25/eb/48/46/DM00103319.pdf/files/DM00103319.pdf/jcr:content/translations/en.DM00103319.pdf)
+[3D accelerometer, 3D gyroscope, 3D magnetometer LSM9DS1](http://www.st.com/content/ccc/resource/technical/document/datasheet/1e/3f/2a/d6/25/eb/48/46/DM00103319.pdf/files/DM00103319.pdf/jcr:content/translations/en.DM00103319.pdf)
 
 TEMP/HUM:
 [HTS221 Capacitive digital sensor for relative humidity and temperature] (http://www.st.com/content/ccc/resource/technical/document/datasheet/4d/9a/9c/ad/25/07/42/34/DM00116291.pdf/files/DM00116291.pdf/jcr:content/translations/en.DM00116291.pdf)
 
 NFC:
-https://www.nxp.com/documents/data_sheet/PN512.pdf
+[NXP N512](https://www.nxp.com/documents/data_sheet/PN512.pdf)
 
+EVERLOOP:
+[RGBW Leds](http://blinkinlabs.com/wp-content/uploads/2016/01/SK6812RGBW-datasheet.pdf)
 
