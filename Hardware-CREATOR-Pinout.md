@@ -1,0 +1,1 @@
+![Pinout](https://storage.googleapis.com/packages.matrix.one/wiki-images/hardware/creator_pinout.png)
