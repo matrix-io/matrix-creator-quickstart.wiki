@@ -19,7 +19,8 @@ These will be programmed for you at boot after you follow the [getting started](
 
 ## HARDWARE
 * [Overview](Hardware)
-
+* [Firmware for the SAM3S MCU](https://github.com/matrix-io/matrix-creator-mcu)
+* [Verilog example](https://github.com/matrix-io/matrix-creator-fpga)
 
 ## Questions?
 
