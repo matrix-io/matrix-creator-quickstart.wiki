@@ -2,11 +2,9 @@ With the following instructions you will be able to run demos for the Everloop L
 
 [[https://creator.matrix.one/images/arm-matrix-2.png|alt=MATRIX Creator]]
 
-If you followed the [getting started](getting-started) steps the [FPGA](fpga-programming) and the [SAM3 MCU](sam3mcu-programming) should be programmed and ready.
+If you followed the [getting started](getting-started) steps the [FPGA](fpga-programming) and the [SAM3 MCU](sam3mcu-programming) should be programmed and ready. Also, [SPI should have been enabled for you](enable-spi).
 
-You also need to [enable SPI in Raspbian](enable-spi). This is important, it comes disabled by default and without enabling it this demo won't work.
-
-Now get the required source code and build it:
+Thus you can just get the required source code and build it:
 
     git clone https://github.com/matrix-io/matrix-creator-hal.git
     cd matrix-creator-hal
