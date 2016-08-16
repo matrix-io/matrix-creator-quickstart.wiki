@@ -9,7 +9,7 @@ MALOS gives you direct access to the hardware devices, and each device has four 
 3. (base_port + 2) is used as error channel. ZMQ PUSH. If an error occurs, it will be sent in this channel.
 4. (base_port + 3) is used to send device updates. ZMQ PUSH. Clients will normally listen on this port for updates. 
 
-It's important to note that **more than one program** can subscribe to the **error channel** and the **device updates channel**. This is achieved than to the PUB/SUB model of ZMQ.
+It's important to note that **more than one program** can subscribe to the **error channel** and the **device updates channel**. This is achieved thanks to the PUB/SUB model of ZMQ.
 
 In this [Node.js example](https://github.com/matrix-io/matrix-creator-malos/blob/master/src/js_test/test_imu.js) you can see all the channels used. If you want to run it you need to edit the IP address (and maybe the port depending on the device base-port mapping. Later in this document we explain how to query this mapping).
 
