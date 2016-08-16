@@ -1,4 +1,4 @@
-`sudo apt-get install sox`
+`sudo apt-get install sox alsa-utils `
 
 `alsamixer`
 
