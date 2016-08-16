@@ -10,9 +10,10 @@ make`
 
 `cd demos`
 
-`./micarray_recorder
-
-ls -1 *raw`
+`
+./micarray_recorder
+ls -1 *raw
+`
 
 `sox -r 16000 -c 1 -e signed -c 1 -e signed -b 16 mic_16000_s16le_channel_0.raw channel_0.wav
 aplay channel_0.wav
