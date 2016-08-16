@@ -11,6 +11,11 @@ Each device has four sockets.
 
 In this [Node.js example](https://github.com/matrix-io/matrix-creator-malos/blob/master/src/js_test/test_imu.js) you can see all the channels used. If you want to run it you need to edit the IP address (and maybe the port depending on the device base-port mapping. Later in this document we explain how to query this mapping).
 
+## TODO
+
+Pending work to make this document (and the programs better).
+- Do not hardcode Raspberry Pi IP address. In any case, this address will likely be 127.0.0.1 in the future because access to MALOS will be done via MATRIX OS.
+
 ## Install the most recent version
 
 To use it make sure that you have the most recent version installed:
@@ -63,3 +68,7 @@ This is what the output looks like:
            needs_pings: false,
            timeout_after_last_ping: 5000,
            notes_for_human: 'Write-only. There are 35 leds. Values range from 0 to 255. Check message EverloopImage (protocol buffer)' } ] }
+
+## Everloop demo
+
+If the previous examples have been running for you, you can run the [Everlooop LED array demo](https://github.com/matrix-io/matrix-creator-malos/blob/master/src/js_test/test_everloop.js). Remember to edit the IP address of your Raspberry PI.
