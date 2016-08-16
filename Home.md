@@ -5,7 +5,7 @@ Welcome to the MATRIX Creator wiki! This is where we'll be hosting all the docum
 ## Getting Started
 
 * [Getting Started: Installing required software](getting-started)
-* [Everloop LED array and misc demos](everloop-led-array-and-imu)
+* [Everloop LED array and misc demos](everloop-led-array-and-imu) -- Using C++ hardware abstraction layer.
 
 ## Additional Tools
 
