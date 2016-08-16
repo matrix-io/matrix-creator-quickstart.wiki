@@ -1,5 +1,7 @@
 sudo apt-get install sox
 
+alsamixer
+
 
 cd matrix-creator-hal 
 mkdir build && cd build
