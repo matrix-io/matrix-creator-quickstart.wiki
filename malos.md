@@ -34,4 +34,32 @@ And then run it. You should see an output like the following one:
 
 ## Query device list
 
-Once you start 
+This [Node.js example](https://github.com/matrix-io/matrix-creator-malos/blob/master/src/js_test/test_driver_info.js) shows how you can query the device list and some capabilities. This program uses a ZMQ RPC call.
+
+You need to edit it to match the IP of the Raspberry PI and the first port printed when the command malos is started (20012 in the sample session shown above).
+
+This is what the output looks like:
+
+    $ nodejs  test_driver_info.js 
+    { info: 
+       [ { driver_name: 'IMU',
+           base_port: 20013,
+           provides_updates: true,
+           delay_between_updates: 1000,
+           needs_pings: true,
+           timeout_after_last_ping: 5000,
+           notes_for_human: 'Provides yaw/pitch/roll. Check Imu message (protocol buffer)' },
+         { driver_name: 'Humidity',
+           base_port: 20017,
+           provides_updates: true,
+           delay_between_updates: 1000,
+           needs_pings: true,
+           timeout_after_last_ping: 5000,
+           notes_for_human: 'Provides humidity and temperature. Check Humidity message (protocol buffer)' },
+         { driver_name: 'Everloop',
+           base_port: 20021,
+           provides_updates: false,
+           delay_between_updates: 1000,
+           needs_pings: false,
+           timeout_after_last_ping: 5000,
+           notes_for_human: 'Write-only. There are 35 leds. Values range from 0 to 255. Check message EverloopImage (protocol buffer)' } ] }
