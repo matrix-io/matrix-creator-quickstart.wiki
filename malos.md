@@ -74,3 +74,5 @@ This is what the output looks like:
 ## Everloop demo
 
 If the previous examples have been running for you, you can run the [Everlooop LED array demo](https://github.com/matrix-io/matrix-creator-malos/blob/master/src/js_test/test_everloop.js). Remember to edit the IP address of your Raspberry PI.
+
+For the impatient, here is a video of what this demo does: [https://youtu.be/b0n2-hzFgcY](https://youtu.be/b0n2-hzFgcY).
