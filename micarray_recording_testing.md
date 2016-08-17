@@ -12,11 +12,13 @@ Run the volumen control
 
     alsamixer
 
+Install and compile the MATRIX Creator's hardware abstraction layer
 
-cd matrix-creator-hal 
-mkdir build && cd build
-cmake ..
-make
+    git clone https://github.com/matrix-io/matrix-creator-hal.git
+    cd matrix-creator-hal 
+    mkdir build && cd build
+    cmake ..
+    make
 
 cd demos
 
