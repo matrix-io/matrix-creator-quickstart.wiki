@@ -1,4 +1,6 @@
-Update and upgrade
+First check the [Getting started](Getting-Started)
+
+Update and upgrade the raspbian
 
     sudo apt-get update
     sudo apt-get upgrade
