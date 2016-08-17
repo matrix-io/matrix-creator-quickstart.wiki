@@ -39,7 +39,7 @@ Convert the audio
     sox -r 16000 -c 1 -e signed -c 1 -e signed -b 16 mic_16000_s16le_channel_7.raw channel_7.wav
 
 
-Play the wave file
+Play the wave file (i.e. audio from channel 0)
 
     aplay channel_0.wav
 
