@@ -1,6 +1,6 @@
-`sudo apt-get install sox alsa-utils `
+sudo apt-get install sox alsa-utils 
 
-`alsamixer`
+alsamixer
 
 
 cd matrix-creator-hal 
@@ -10,11 +10,11 @@ make
 
 cd demos
 
-`./micarray_recorder`
+./micarray_recorder
 
-`ls -1 *raw`
+ls -1 *raw
 
-`sox -r 16000 -c 1 -e signed -c 1 -e signed -b 16 mic_16000_s16le_channel_0.raw channel_0.wav`
+sox -r 16000 -c 1 -e signed -c 1 -e signed -b 16 mic_16000_s16le_channel_0.raw channel_0.wav
 
-`aplay channel_0.wav`
+aplay channel_0.wav
 
