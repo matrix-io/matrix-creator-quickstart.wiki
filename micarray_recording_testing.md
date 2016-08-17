@@ -20,13 +20,14 @@ Install and compile the MATRIX Creator's hardware abstraction layer
     cmake ..
     make
 
-cd demos
+Run capture and check the recorded files
+    cd demos
+    ./micarray_recorder
+    ls -1 *raw
 
-./micarray_recorder
+Convert the audio
+    sox -r 16000 -c 1 -e signed -c 1 -e signed -b 16 mic_16000_s16le_channel_0.raw channel_0.wav
 
-ls -1 *raw
-
-sox -r 16000 -c 1 -e signed -c 1 -e signed -b 16 mic_16000_s16le_channel_0.raw channel_0.wav
-
-aplay channel_0.wav
+Play the wave file
+    aplay channel_0.wav
 
