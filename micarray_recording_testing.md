@@ -1,6 +1,16 @@
-sudo apt-get install sox alsa-utils 
+Update and upgrade
 
-alsamixer
+    sudo apt-get update
+    sudo apt-get upgrade
+
+
+Install Alsa tools an sox utility
+
+    sudo apt-get install sox alsa-utils 
+
+Run the volumen control
+
+    alsamixer
 
 
 cd matrix-creator-hal 
