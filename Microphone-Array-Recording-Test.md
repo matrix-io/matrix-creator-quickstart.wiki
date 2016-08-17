@@ -6,7 +6,7 @@ Update and upgrade the raspbian
     sudo apt-get upgrade
 
 
-Install Alsa tools an sox utility
+Install _Alsa tools_ and the _sox_ utility
 
     sudo apt-get install sox alsa-utils 
 
