@@ -1,6 +1,6 @@
-# MALOS Hardware Abstraction Layer
+# Matrix Application Layer for OS
 
-MALOS is the program that sits between the low level hardware layer and MATRIX OS. This program allows MATRIX OS to access the board hardware via [ZeroMQ](http://zeromq.org/) sockets.
+MALOS is the program that sits between the low level hardware layer and MATRIX OS. This program allows MATRIX OS to access the board hardware via [ZeroMQ](http://zeromq.org/) sockets. You can also use it directly, as it is done with the examples below.
 
 MALOS gives you direct access to the hardware devices, and each device has four ZeroMQ (ZMQ) sockets:
 
