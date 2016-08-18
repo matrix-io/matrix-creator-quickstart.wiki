@@ -6,6 +6,7 @@ Welcome to the MATRIX Creator wiki! This is where we'll be hosting all the docum
 
 * [Getting Started: Installing required software](getting-started)
 * [Everloop LED array and misc demos](everloop-led-array-and-imu) -- Using HAL C++ hardware abstraction layer.
+* [Everloop LED array and misc demos](malos) -- Using Node.js and MALOS (Matrix Abstraction Layer for OS).
 
 ## Additional Tools
 
