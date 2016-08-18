@@ -10,7 +10,7 @@ Now update the package list.
 
 Then you can install the required packages.
 
-    sudo apt-get install matrix-creator-init cmake g++ git
+    sudo apt-get install matrix-creator-init matrix-creator-malos cmake g++ git
 
 **Now reboot the Raspberry Pi**. After rebooting the FPGA and the SAM3 MCU will be programmed for you automatically.
 That is, after *every* reboot the FPGA will be programmed for you with the default firmware and you will be able to [play with the EverLoop LEDs](everloop-led-array-and-imu).
