@@ -1,4 +1,4 @@
-First check the [Getting started](Getting-Started)
+First check the [Getting started](2.-Getting-Started)
 
 Update and upgrade the raspbian
 
