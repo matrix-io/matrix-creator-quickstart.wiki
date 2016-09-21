@@ -30,10 +30,10 @@ Log in again. You can run MALOS-eye in a console session.
     You can query specific driver info using port 22012.
     Registered driver GESTURE with port 22013.
 
-Now let's get the sample code that talks to MALOS-eye.
-
+Now let's get the Javascript sample code that talks to MALOS-eye.
 
     cd && mkdir git && cd git
     git clone https://github.com/arhuaco/malos-eye.git && cd malos-eye
     git submodule init && git submodule update
 
+You need to install Node.js for the Raspberry. There are instructions for this in the [MALOS](4.-MALOS) wiki page.
