@@ -12,4 +12,9 @@ Now let's update the packages.
     sudo apt-get upgrade
     sudo reboot
 
+You need to reboot because the Linux kernel will be updated and we need to use the new kernel with a new module.
+
+Now install required packages.
+
+    sudo apt-get install malos-eye git libzmq3-dev
 
