@@ -12,9 +12,12 @@ Now let's update the packages.
 
     sudo apt-get update
     sudo apt-get upgrade
-    sudo reboot
 
-You need to reboot because the Linux kernel will be updated and we need to use the new kernel with a new module.
+Now enable the camera and reboot (You can debug from raspi-config or with "sudo reboot").
+ 
+    sudo raspi-config
+
+You need to reboot for the camera to be enabled because the Linux kernel was updated and we need to use the new kernel with a new module.
 
 Now install required packages.
 
