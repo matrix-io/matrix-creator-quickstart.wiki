@@ -37,3 +37,19 @@ Now let's get the Javascript sample code that talks to MALOS-eye.
     git submodule init && git submodule update
 
 You need to install Node.js for the Raspberry. There are instructions for this in the [MALOS](4.-MALOS) wiki page.
+
+Then you need to get into the directory malos-eye/examples and install the required Node.js modules.
+
+    npm install zmq protobufjs
+
+Ready to talk to MALOS-eye! First, let's find out about the MALOS instance (MALOS is a protocol).
+
+    node test_driver_info.js 
+    { info: 
+       [ { driver_name: 'GESTURE',
+           base_port: 22013,
+           provides_updates: true,
+           delay_between_updates: 1000,
+           needs_pings: true,
+           timeout_after_last_ping: 5000,
+           notes_for_human: 'Provides Gesture Detection (demographics)' } ] }
