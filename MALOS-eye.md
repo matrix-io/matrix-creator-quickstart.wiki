@@ -15,7 +15,7 @@ Now let's update the packages.
     sudo apt-get update
     sudo apt-get upgrade
 
-Now enable the camera and reboot (You can debug from raspi-config or with "sudo reboot").
+Now enable the camera and reboot (You can reboot from raspi-config or with "sudo reboot").
  
     sudo raspi-config
 
