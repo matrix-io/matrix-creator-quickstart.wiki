@@ -4,7 +4,7 @@ Requirements: Raspberry PI 2 or 3 with camera installed.
 
 MALOS-eye is a component that exposes computer vision capabilities. At the moment it can be used by MATRIX-OS (or other programs) to get demographics data.
 
-This document is work in progress. It shows how to install MALOS-eye from scratch, starting from a Raspbian image. If you already did the [Getting started](2.-Getting-Started) instructions and you are experienced with Linux you might need to adjust some of the instructions.
+This document is work in progress. It shows how to install MALOS-eye from scratch, starting from a Raspbian image. If you already did the [Getting started](2.-Getting-Started) instructions and you are experienced with Linux you can skip some of the instructions.
 
 First, let's initialize the system adding the package repository.
 
@@ -59,12 +59,12 @@ Ready to talk to MALOS-eye! First, let's find out about the MALOS process. It ha
            timeout_after_last_ping: 5000,
            notes_for_human: 'Provides Gesture Detection (demographics)' } ] }
 
-Now let's get demographics data! This will send faces to the cloud, where the server will try to detect emotion, age and gender. The faces are not being stored.
+Now let's get demographics data! This will send faces to the cloud, where the server will try to detect emotion, age, gender and face orientation. The faces are not being stored in the server.
 
     sudo modprobe bcm2835-v4l2 # This gets us /dev/video0
     node test_query_demographics.js
 
-Get the camera pointing to a face (the face can't be very close) and watch the output.
+Get the camera pointing to a face with the right orientation (the face can't be very close) and watch the output.
 
 You'll get a protocol buffer for each detection where the person is looking at the camera.
 
