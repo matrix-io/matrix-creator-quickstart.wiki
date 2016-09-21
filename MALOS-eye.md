@@ -1,5 +1,7 @@
 TODO: Replace references to "https://github.com/arhuaco/" once we move the code to the official repo.
 
+Requirements: Raspberry PI 2 or 3 with camera installed.
+
 MALOS-eye is a component that exposes computer vision capabilities. At the moment it can be used by MATRIX-OS (or other programs) to get demographics data.
 
 This document is work in progress. It shows how to install MALOS-eye from scratch, starting from a Raspbian image. If you already did the [Getting started](2.-Getting-Started) instructions and you are experienced with Linux you might need to adjust some of the instructions.
@@ -56,3 +58,71 @@ Ready to talk to MALOS-eye! First, let's find out about the MALOS process. It ha
            needs_pings: true,
            timeout_after_last_ping: 5000,
            notes_for_human: 'Provides Gesture Detection (demographics)' } ] }
+
+Now let's get demographics data! This will send faces to the cloud, where the server will try to detect emotion, age and gender. The faces are not being stored.
+
+    sudo modprobe bcm2835-v4l2 # This gets us /dev/video0
+    node test_query_demographics.js
+
+Get the camera pointing to a face (the face can't be very close) and watch the output.
+
+You'll get a protocol buffer for each detection where the person is looking at the camera.
+
+TODO: Explain the output and/or improve it.
+
+    { rect_detection:
+       [ { algorithm: 'DEFAULT',
+           location: null,
+           tag: 'FACE',
+           confidence: 0,
+           facial_recognition: [Object],
+           image: <Buffer >,
+           image_small: <Buffer > } ],
+      image: <Buffer >,
+      image_small: <Buffer > }
+    [ { tag: 'GENDER',
+        confidence: 0,
+        age: 0,
+        gender: 'FEMALE',
+        emotion: 'ANGRY',
+        face_signature: [],
+        face_id: '',
+        pose_yaw: 0,
+        pose_roll: 0,
+        pose_pitch: 0,
+        basic_feature: null },
+      { tag: 'EMOTION',
+        confidence: 0,
+        age: 0,
+        gender: 'MALE',
+        emotion: 'CALM',
+        face_signature: [],
+        face_id: '',
+        pose_yaw: 0,
+        pose_roll: 0,
+        pose_pitch: 0,
+        basic_feature: null },
+      { tag: 'AGE',
+        confidence: 0,
+        age: 28,
+        gender: 'MALE',
+        emotion: 'CALM',
+        face_signature: [],
+        face_id: '',
+        pose_yaw: 0,
+        pose_roll: 0,
+        pose_pitch: 0,
+        basic_feature: null },
+      { tag: 'HEAD_POSE',
+        confidence: 0,
+        age: 0,
+        gender: 'MALE',
+        emotion: 'ANGRY',
+        face_signature: [],
+        face_id: '',
+        pose_yaw: -0.025157811120152473,
+        pose_roll: -0.07877098023891449,
+        pose_pitch: -0.11271196603775024,
+        basic_feature: null } ]
+
+This is a draft. It will be improved very soon.
