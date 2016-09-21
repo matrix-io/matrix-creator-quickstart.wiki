@@ -42,7 +42,7 @@ Then you need to get into the directory malos-eye/examples and install the requi
 
     npm install zmq protobufjs
 
-Ready to talk to MALOS-eye! First, let's find out about the MALOS instance (MALOS is a protocol).
+Ready to talk to MALOS-eye! First, let's find out about the MALOS process. It has a single driver for the moment.
 
     node test_driver_info.js 
     { info: 
