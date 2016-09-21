@@ -12,6 +12,18 @@ Now let's update the packages.
     sudo apt-get upgrade
     sudo reboot
 
+You can run MALOS-eye in a console session.
+
+    malos_eye 
+    **************
+    MALOS eye starting
+    **************
+    
+    You can query specific driver info using port 22012.
+    Registered driver GESTURE with port 22013.
+
+Now let's get the sample code that talks to MALOS-eye.
+
 You need to reboot because the Linux kernel will be updated and we need to use the new kernel with a new module.
 
 Now install required packages.
