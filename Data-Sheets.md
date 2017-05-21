@@ -9,7 +9,7 @@ NFC:
 [NXP N512](https://www.nxp.com/documents/data_sheet/PN512.pdf)
 
 FPGA:
-[Spartan 6 - xc6slx4tqg144] (http://www.xilinx.com/support/documentation/data_sheets/ds160.pdf)
+[Spartan 6 - xc6slx4tqg144](http://www.xilinx.com/support/documentation/data_sheets/ds160.pdf)
 
 Microcontroller: [Atmel Cortex M3 ATSAM3S2](http://www.atmel.com/Images/Atmel-6500-32-bit-Cortex-M3-Microcontroller-SAM3S4-SAM3S2-SAM3S1_Datasheet.pdf)
 
