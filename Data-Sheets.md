@@ -19,9 +19,14 @@ TEMP/HUM:
 UV: 
 [Vishay UV A Light Sensor](http://www.vishay.com/docs/84277/veml6070.pdf)
 
-NFC:
-[NXP N512](https://www.nxp.com/documents/data_sheet/PN512.pdf)
-
 EVERLOOP:
 [RGBW Leds](http://blinkinlabs.com/wp-content/uploads/2016/01/SK6812RGBW-datasheet.pdf)
 
+NFC:
+[NXP N512](https://www.nxp.com/documents/data_sheet/PN512.pdf)
+
+IEEE 802.15.4:
+[EM3588 SoCs and Networking Co-Processors for zigbee® and Thread](https://www.silabs.com/documents/public/data-sheets/EM358x.pdf)
+
+ZWave:
+[Z Wave® module](http://z-wave.sigmadesigns.com/wp-content/uploads/ZM5202_br.pdf)
