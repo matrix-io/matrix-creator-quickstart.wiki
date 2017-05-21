@@ -1,8 +1,17 @@
 ## Datasheets
-Microcontroller: [Atmel Cortex M3 ATSAM3S2](http://www.atmel.com/Images/Atmel-6500-32-bit-Cortex-M3-Microcontroller-SAM3S4-SAM3S2-SAM3S1_Datasheet.pdf)
+ZWave:
+[Z Wave® module](http://z-wave.sigmadesigns.com/wp-content/uploads/ZM5202_br.pdf)
+
+IEEE 802.15.4:
+[EM3588 SoCs and Networking Co-Processors for zigbee® and Thread](https://www.silabs.com/documents/public/data-sheets/EM358x.pdf)
+
+NFC:
+[NXP N512](https://www.nxp.com/documents/data_sheet/PN512.pdf)
 
 FPGA:
 [Spartan 6 (xc6slx4tqg144)] (http://www.xilinx.com/support/documentation/data_sheets/ds160.pdf)
+
+Microcontroller: [Atmel Cortex M3 ATSAM3S2](http://www.atmel.com/Images/Atmel-6500-32-bit-Cortex-M3-Microcontroller-SAM3S4-SAM3S2-SAM3S1_Datasheet.pdf)
 
 MICS:
 [MEMS MP34DB02](http://www.st.com/content/ccc/resource/technical/document/datasheet/57/af/88/31/7b/59/4f/77/DM00111225.pdf/files/DM00111225.pdf/jcr:content/translations/en.DM00111225.pdf)
@@ -21,12 +30,3 @@ UV:
 
 EVERLOOP:
 [RGBW Leds](http://blinkinlabs.com/wp-content/uploads/2016/01/SK6812RGBW-datasheet.pdf)
-
-NFC:
-[NXP N512](https://www.nxp.com/documents/data_sheet/PN512.pdf)
-
-IEEE 802.15.4:
-[EM3588 SoCs and Networking Co-Processors for zigbee® and Thread](https://www.silabs.com/documents/public/data-sheets/EM358x.pdf)
-
-ZWave:
-[Z Wave® module](http://z-wave.sigmadesigns.com/wp-content/uploads/ZM5202_br.pdf)
